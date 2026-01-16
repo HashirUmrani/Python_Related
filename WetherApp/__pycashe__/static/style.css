@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Basic Reset */
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #fdf6f0; /* Creamy white */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+}
+
+/* Heading */
+#main_heading {
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 2.5rem;
+  color: #2b2b2b;
+}
+
+/* Weather Search Box */
+.weather-search-box {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 0 15px;
+  height: 60px;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.weather-search-box i {
+  font-size: 24px;
+  color: #707070;
+  margin-right: 10px;
+}
+
+.weather-search-box input {
+  flex: 1;
+  height: 100%;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  padding: 0 10px;
+  background: transparent;
+  color: #333;
+}
+
+.weather-search-box button {
+  background-color: #4070f4;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.weather-search-box button:hover {
+  background-color: #265df2;
+}
+
+@media screen and (max-width: 500px) {
+  .weather-search-box {
+    height: 52px;
+    padding: 0 10px;
+  }
+
+  .weather-search-box input {
+    font-size: 14px;
+  }
+
+  .weather-search-box button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .weather-search-box i {
+    font-size: 20px;
+  }
+}
+/* Weather Display Card */
+.show_data {
+  background: #ffffff;
+  color: #333;
+  padding: 20px 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Match input field shadow */
+  margin-top: 20px;
+  font-size: 16px;
+  text-align: left;
+}
+.show_data h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.b_tag {
+  color: #111;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  color: #555;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* Messages (via Bootstrap or manually styled) */
+.alert {
+  max-width: 500px;
+  margin: 0 auto 20px auto;
+  font-size: 16px;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 500px) {
+  .input-box {
+    height: 66px;
+    padding: 0 12px;
+  }
+
+  .input-box input {
+    font-size: 16px;
+  }
+
+  .input-box .button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .show_data {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
